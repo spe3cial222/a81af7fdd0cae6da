@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths S01E13 1080p HEVC 10bit WEB-DL Multi Audio ESub
+
+Language: eng
+Title: English Signs
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/c39d7f4ac80ff719_eng_0.ass
+Filename: c39d7f4ac80ff719_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English Dubtitle
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/a5d945dea0f0d7ba_eng_1.ass
+Filename: a5d945dea0f0d7ba_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/f29d1b8c6e73cd83_eng_2.ass
+Filename: f29d1b8c6e73cd83_eng_2.ass
+
+--------------------------------------------------------------------------------
+
